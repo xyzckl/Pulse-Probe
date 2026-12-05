@@ -1,0 +1,4 @@
+# Required secrets for PulseProbe (used by `wrangler dev` locally and prompted during Deploy to Cloudflare)
+# Copy this file to `.dev.vars` for local development. Do NOT commit `.dev.vars`.
+ADMIN_PASSWORD=change-me-to-a-strong-password
+SESSION_SECRET=change-me-to-a-random-32-byte-hex-secret
