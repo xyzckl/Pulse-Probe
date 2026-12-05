@@ -17,6 +17,22 @@
 
 ---
 
+## 界面预览
+
+### 主页状态演示
+
+![PulseProbe 主页状态演示](./images/image1.png)
+
+> **说明：** **页眉标题**与 **Logo**（以及自定义导航链接和顶部公告）均可在管理后台自由自定义。
+
+### 设置页面 — 动态壁纸取色
+
+![PulseProbe 设置页面动态取色](./images/image2.png)
+
+> 支持客户端 Material Design 3（HCT）动态壁纸取色，可在管理后台实时调节壁纸链接、动态取色开关与强度、背景模糊度、暗化遮罩、表面透明度及最大帧率（Max FPS）限制。
+
+---
+
 ## 核心特性
 
 ### Material Design 3 视觉与动态取色引擎
@@ -139,6 +155,7 @@ npm run deploy
 ```text
 .
 ├── .github/workflows/deploy.yml  # 可选 GitHub Actions 自动部署工作流
+├── images/                       # README 展示截图
 ├── migrations/                   # Cloudflare D1 数据库 SQL 迁移文件
 ├── src/
 │   ├── client/                   # React 19 + MD3 前端（HCT 动态取色、弹簧动效、管理后台）

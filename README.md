@@ -17,6 +17,22 @@
 
 ---
 
+## Screenshots
+
+### Public Status Page
+
+![PulseProbe Public Status Dashboard](./images/image1.png)
+
+> **Note:** Both the **header title** and **logo** (as well as custom navigation links and announcements) are fully customizable in the Admin Console.
+
+### Admin Settings — Dynamic Wallpaper Color Extraction
+
+![PulseProbe Dynamic Color Extraction Settings](./images/image2.png)
+
+> Client-side Material Design 3 (HCT) dynamic theming with real-time controls for wallpaper URLs, dynamic color extraction strength, background blur, dim overlay, surface opacity, and Max FPS limit.
+
+---
+
 ## Features
 
 ### Material Design 3 & Dynamic Visual Engine
@@ -139,6 +155,7 @@ npm run deploy
 ```text
 .
 ├── .github/workflows/deploy.yml  # Optional GitHub Actions CI/CD to Cloudflare
+├── images/                       # README screenshots
 ├── migrations/                   # Cloudflare D1 SQL migrations
 ├── src/
 │   ├── client/                   # React 19 + MD3 frontend (HCT theme engine, springs, admin UI)
